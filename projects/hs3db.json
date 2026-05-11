@@ -1,0 +1,22 @@
+{
+    "Title": "Dashboard&nbsp;for&nbsp;HS3&nbsp;Inventory&nbsp;Database",
+    "Priority": 3,
+    "Categories": ["Python"],
+    "Summary": "Dashboard for Hackerspace Trójmiasto inventory database.",
+    "Cover": "hahs3.jpg",
+    "Website": "https://martasien.github.io/hs3-baza-zasobow-dashboard/",
+    "Tags": [
+        {
+            "Name": "GitHub Actions",
+            "Link": ""
+        },
+        {
+            "Name": "Web Development",
+            "Link": ""
+        },
+        {
+            "Name": "Python",
+            "Link": ""
+        }
+    ]
+}

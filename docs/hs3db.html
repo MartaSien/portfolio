@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        
+        <meta charset="utf-8"/>
+        <meta name="description" content="Portfolio of Marta Sienkiewicz"/>
+        <title>MartaSien</title>
+        <link rel="shortcut icon" href="static/favicon.ico">
+        <!-- Font Awesome CSS -->
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="static/css/bootstrap.min.css">
+        <link rel="stylesheet" href="static/css/style.css">
+        
+    </head>
+
+    <body style="font-family: sans-serif;">
+        <div id="site-body" class="container-fluid">
+            <div class="row flex-nowrap">
+                <div class="col-auto px-0">
+                    <div class="sidenav">
+                        <ul class="list-group list-group-flush">
+                            <a href="index.html" class="list-group-item list-green list-group-item-action"><i class="fa fa-home" aria-hidden="true"></i> HOME</a>
+                        </ul>
+                        <hr>
+                        <ul class="list-group list-group-flush list-green">
+                            <div class="list-group-item list-green border-0">CONTACT ME</div>
+                            <a href="mailto:msienkiewicz7@gmail.com" class="list-group-item list-green list-group-item-action"><i class="fa fa-envelope" aria-hidden="true"></i> e-mail</a>
+                            <a href="https://www.github.com/martasien" class="list-group-item list-green list-group-item-action"><i class="fa-brands fa-github-alt" aria-hidden="true"></i></i> GitHub</a>
+                            <a href="https://www.linkedin.com/in/marta-sienkiewicz-33898a120/" class="list-group-item list-green list-group-item-action"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                        </ul>
+                    </div>
+                </div>
+                <main class="col ps-md-2 pt-2">
+                    <div class="container">
+                        
+    <h2>Dashboard for Hackerspace Trójmiasto inventory database.</h2>
+<h3>Introduction</h3>
+<p>Script that generates a summary of Hackerspace Trójmiasto inventory database, in a form of a static website.</p>
+<h3>Hackerspace Trójmiasto inventory database</h3>
+<p><a href="https://hs3.pl/">Hackerspace Trójmiasto</a> (abbrv. HS3) is a community focused on technology, as well as a physical space for creating projects and events. To share the information about available tools, projects and other resources to all users, we looked for a simple and low cost inventory management solution. In the end, I've proposed to use our selfhosted <a href="https://kb.hs3.pl/c/hs3/baza-wiedzy-hackerspaceu/9">Discourse forum</a>, and designed a simple process around it. Thanks to help from many other hackerspace members, it's been a success. Currently, we have 460 records in our database and I've heard from many people that it made it much easier to find tools.</p>
+<p>What I love about this solution:</p>
+<ul>
+<li>we have the Discourse's ecosystem of plugins</li>
+<li>it's completely open source</li>
+<li>the database is completely public</li>
+<li>creating new records is as easy and accessible as making new posts</li>
+<li>it helped us engage new users to Discourse, as we've been trying to be less reliant on commercial solutions, such as Discord or GitHub</li>
+</ul>
+<p>We've also settled for a simple and low cost way to mark resources in the physical space. Each one has a sticker with a QR code that leads to the Discourse record. The posts are generated with a unique ID, available in the URL. At first, we toyed with the idea to generate a unique UUID or mnemonic. It was fun to explore these algorithms, but there is nothing like finding a reliable tool that can solve it for you. 🙂</p>
+<p>At HS3, we have a <a href="https://kb.hs3.pl/t/drukarka-brother-pt-e550wsp/139">label printer</a> and I've designed a template for an inventory record sticker. This makes the whole process of adding a new record and marking it in a physical space fast, simple and as easy to maintain as possible, without using more expensive solutions like <a href="https://pl.wikipedia.org/wiki/RFID">RFID</a>.</p>
+<p><img class="img-fluid" src="static/db-lego.jpeg" alt="Sample database record - LEGO"/></p>
+
+                    </div>
+                </main>
+            </div>
+        </div>
+    </body>
+</html>
